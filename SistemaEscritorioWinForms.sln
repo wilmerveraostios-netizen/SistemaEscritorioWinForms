@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscritorioWinForms", "SistemaEscritorioWinForms.csproj", "{1D2D2A3A-AC6B-4F97-AC14-42AE2B8FC057}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D2D2A3A-AC6B-4F97-AC14-42AE2B8FC057}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D2D2A3A-AC6B-4F97-AC14-42AE2B8FC057}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D2D2A3A-AC6B-4F97-AC14-42AE2B8FC057}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D2D2A3A-AC6B-4F97-AC14-42AE2B8FC057}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB33B70C-65F5-4B5D-AE59-0A43D86A7F17}
+	EndGlobalSection
+EndGlobal
